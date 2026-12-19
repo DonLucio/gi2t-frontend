@@ -416,6 +416,50 @@ export class Publicaciones implements OnInit{
 
   public publicaciones = [
     {
+      'id': 103,
+      'url': 'https://doi.org/10.5281/zenodo.25317573',
+      'target': true,
+      'date': 'Diciembre, 2026',
+      'title': 'Caracterización del trabajo colaborativo. Informe técnico de resultados, integración de evidencia y plan de intervención',
+      'subtitle': 'Informe técnico consolidado — Línea base 2026-2',
+      'text': 'Informe técnico que caracteriza la experiencia de 48 estudiantes de la Universidad del Valle, sede Pacífico, y la Universidad del Pacífico en un proyecto colaborativo apoyado por inteligencia artificial. Integra evidencia cuantitativa y cualitativa y propone un plan de intervención pedagógica.',
+      'doi': 'https://doi.org/10.5281/zenodo.25317573',
+      'image': 'doc103.jpg'
+    },
+    {
+      'id': 104,
+      'url': 'https://doi.org/10.5281/zenodo.25317524',
+      'target': true,
+      'date': 'Septiembre, 2025',
+      'title': 'Boletín - Infraestructura TIC Buenaventura',
+      'subtitle': 'Insights. Tecnología, Sociedad y Educación — Edición 3',
+      'text': 'Caracterización de la infraestructura TIC de instituciones educativas de básica secundaria del distrito de Buenaventura, con información levantada en 2024. El análisis compara hardware, software, conectividad, soporte, capacitación y uso pedagógico para identificar brechas y prioridades de mejoramiento.',
+      'doi': 'https://doi.org/10.5281/zenodo.25317524',
+      'image': 'doc104.jpg'
+    },
+    {
+      'id': 105,
+      'url': 'https://doi.org/10.5281/zenodo.25317547',
+      'target': true,
+      'date': 'Diciembre, 2026',
+      'title': 'Boletín - Unipacífico',
+      'subtitle': 'Insights. Tecnología, Sociedad y Educación — Edición 4, Volumen 1',
+      'text': 'Caracterización del trabajo colaborativo en Ingeniería de Sistemas de la Universidad del Pacífico, con énfasis en comunicación, coordinación, liderazgo, organización y habilidades blandas durante un proyecto apoyado por inteligencia artificial.',
+      'doi': 'https://doi.org/10.5281/zenodo.25317547',
+      'image': 'doc105.jpg'
+    },
+    {
+      'id': 106,
+      'url': 'https://doi.org/10.5281/zenodo.25317556',
+      'target': true,
+      'date': 'Diciembre, 2026',
+      'title': 'Boletín - Univalle',
+      'subtitle': 'Insights. Tecnología, Sociedad y Educación — Edición 4, Volumen 1',
+      'text': 'Caracterización del trabajo colaborativo en Proyecto Integrador de Tecnología en Desarrollo de Software de la Universidad del Valle, sede Pacífico, con análisis de participación, comunicación, visión común, liderazgo y organización.',
+      'doi': 'https://doi.org/10.5281/zenodo.25317556',
+      'image': 'doc106.jpg'
+    },
+    {
       'id': 100,
       'url': 'https://atenaeditora.com.br/catalogo/ebook/modelo-para-la-evaluacion-de-infraestructura-ti-en-instituciones-educativas',
       'target': true,
@@ -530,7 +574,7 @@ export class Publicaciones implements OnInit{
         "url": item.url,
         "datePublished": item.date,
         "headline": item.subtitle,
-        "image": `assets/images/publicaciones/doc${item.id}.webp`
+        "image": `assets/images/publicaciones/${item.image || `doc${item.id}.webp`}`
       }))
     };
 
@@ -631,6 +675,16 @@ export class Publicaciones implements OnInit{
         "name": item.title,
         "url": `https://gi2t.org/publicaciones/${item.id}` // Importante: URL interna
         })),
+        ...this.boletines.flatMap((boletin) => boletin.publicaciones).map((item, index) => ({
+          "@type": "ScholarlyArticle",
+          "position": this.publicaciones.length + index + 1,
+          "name": item.title,
+          "description": item.text,
+          "url": `https://gi2t.org/publicaciones/${item.id}`,
+          "sameAs": item.url,
+          "datePublished": item.date,
+          "image": `assets/images/publicaciones/doc${item.id}.webp`
+        })),
         ...this.softwareProducts.map((item, index) => ({
           "@type": "SoftwareApplication",
           "position": this.publicaciones.length + index + 1,
@@ -661,7 +715,7 @@ export class Publicaciones implements OnInit{
       "sameAs": item.url, // Enlace externo (DOI/PDF)
       "url": `https://gi2t.org/publicaciones/${item.id}`, // Enlace canónico interno
       "datePublished": item.date,
-      "image": `assets/images/publicaciones/doc${item.id}.webp`
+      "image": `assets/images/publicaciones/${item.image || `doc${item.id}.webp`}`
     };
 
     script.text = JSON.stringify(jsonLd);

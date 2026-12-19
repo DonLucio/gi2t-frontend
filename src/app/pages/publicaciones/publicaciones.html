@@ -10,7 +10,7 @@
 
         <div class="d-flex mx-sm-3 mb-3 p-sm-3 media-object">
           <div class="flex-shrink-0 text-center">
-            <img [src]="'assets/images/publicaciones/doc'+vistaDetalle.id+'.webp'" style="max-width: 150px;"><br>
+            <img [src]="'assets/images/publicaciones/' + (vistaDetalle.image || ('doc' + vistaDetalle.id + '.webp'))" [alt]="vistaDetalle.title" style="max-width: 150px;"><br>
 
             <a [href]="vistaDetalle.url" target="_blank" class="text-decoration-none text-primary mt-2 d-inline-block"  style="font-size: 1rem; cursor: pointer;">
                 <i class="fa-solid fa-up-right-from-square"></i> Consultar Recurso
@@ -45,7 +45,7 @@
           @for (item of publicaciones; track $index) {
             <div class="d-flex mx-sm-3 mb-3 p-sm-3 media-object">
               <div class="flex-shrink-0 text-center">
-                <img [src]="'assets/images/publicaciones/doc'+item.id+'.webp'"><br>
+            <img [src]="'assets/images/publicaciones/' + (item.image || ('doc' + item.id + '.webp'))" [alt]="item.title"><br>
 
                 <a [routerLink]="['/publicaciones', item.id]" class="text-decoration-none text-primary pointer"  style="font-size: 1rem; cursor: pointer;">
                     <i class="text-primary fa-solid fa-eye"></i>
@@ -86,7 +86,7 @@
                     <div class="d-flex mx-sm-3 mb-3 pb-3 media-object">
                       <div class="flex-shrink-0 text-center">
                         <a [routerLink]="['/publicaciones', item2.id]" style="cursor: pointer;">
-                          <img [src]="'assets/images/publicaciones/doc'+item2.id+'.webp'">
+                          <img [src]="'assets/images/publicaciones/' + ($any(item2).image || ('doc' + item2.id + '.webp'))" [alt]="item2.title">
                         </a>
                       </div>
                       <div class="flex-grow-1 ms-sm-3 mt-3 mt-sm-0 d-none d-sm-block">
