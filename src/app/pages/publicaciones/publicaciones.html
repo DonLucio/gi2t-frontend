@@ -36,7 +36,7 @@
         <section class="col-12 mt-3">
           <div class="m-sm-3 mb-0 divider" style="margin-bottom: 0 !important;">
             <p class="pub-label">Producción Editorial</p>
-            <p class="pub-title">Libros</p>
+            <p class="pub-title">Libros y documentos</p>
 
           </div>
           <div class="mx-3 mt-0 mb-3">
@@ -45,7 +45,7 @@
           @for (item of publicaciones; track $index) {
             <div class="d-flex mx-sm-3 mb-3 p-sm-3 media-object">
               <div class="flex-shrink-0 text-center">
-            <img [src]="'assets/images/publicaciones/' + (item.image || ('doc' + item.id + '.webp'))" [alt]="item.title"><br>
+            <img [src]="'assets/images/publicaciones/' + (item.image || ('doc' + item.id + '.webp'))" [alt]="item.title" style="width: 150px;"><br>
 
                 <a [routerLink]="['/publicaciones', item.id]" class="text-decoration-none text-primary pointer"  style="font-size: 1rem; cursor: pointer;">
                     <i class="text-primary fa-solid fa-eye"></i>

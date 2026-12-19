@@ -45,3 +45,7 @@
 /publicaciones/100
 /publicaciones/101
 /publicaciones/102
+/publicaciones/103
+/publicaciones/104
+/publicaciones/105
+/publicaciones/106

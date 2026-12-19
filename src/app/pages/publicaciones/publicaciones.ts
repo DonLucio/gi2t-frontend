@@ -412,6 +412,54 @@ export class Publicaciones implements OnInit{
 
       ]
     },
+    {
+      'edicion': 3,
+      'fecha': 'Septiembre, 2025',
+      'estado': 'open',
+      'detalle': 'Tercera edición del boletín, dedicada a la caracterización de la infraestructura TIC de instituciones educativas de básica secundaria del distrito de Buenaventura, con información levantada en 2024.',
+      'publicaciones':
+      [
+        {
+          'id': 104,
+          'volumen': 1,
+          'url': 'https://doi.org/10.5281/zenodo.25317524',
+          'date': 'Boletín 3. Septiembre, 2025',
+          'title': 'Insights. Tecnología, Sociedad y Educación',
+          'subtitle': 'Infraestructura TIC en instituciones educativas de Buenaventura',
+          'text': 'Caracterización de la infraestructura TIC de instituciones educativas de básica secundaria del distrito de Buenaventura, con información levantada en 2024. El análisis compara hardware, software, conectividad, soporte, capacitación y uso pedagógico para identificar brechas y prioridades de mejoramiento.',
+          'doi': 'https://doi.org/10.5281/zenodo.25317524'
+        },
+      ]
+    },
+    {
+      'edicion': 4,
+      'fecha': 'Diciembre, 2026',
+      'estado': 'open',
+      'detalle': 'Cuarta edición del boletín, dedicada a la caracterización del trabajo colaborativo apoyado por inteligencia artificial en programas de educación superior del Pacífico colombiano.',
+      'publicaciones':
+      [
+        {
+          'id': 105,
+          'volumen': 1,
+          'url': 'https://doi.org/10.5281/zenodo.25317547',
+          'date': 'Boletín 4. Diciembre, 2026',
+          'title': 'Insights. Tecnología, Sociedad y Educación',
+          'subtitle': 'Caracterización del trabajo colaborativo — Universidad del Pacífico',
+          'text': 'Caracterización del trabajo colaborativo en Ingeniería de Sistemas de la Universidad del Pacífico, con énfasis en comunicación, coordinación, liderazgo, organización y habilidades blandas durante un proyecto apoyado por inteligencia artificial.',
+          'doi': 'https://doi.org/10.5281/zenodo.25317547'
+        },
+        {
+          'id': 106,
+          'volumen': 2,
+          'url': 'https://doi.org/10.5281/zenodo.25317556',
+          'date': 'Boletín 4. Diciembre, 2026',
+          'title': 'Insights. Tecnología, Sociedad y Educación',
+          'subtitle': 'Caracterización del trabajo colaborativo — Universidad del Valle, sede Pacífico',
+          'text': 'Caracterización del trabajo colaborativo en Proyecto Integrador de Tecnología en Desarrollo de Software de la Universidad del Valle, sede Pacífico, con análisis de participación, comunicación, visión común, liderazgo y organización.',
+          'doi': 'https://doi.org/10.5281/zenodo.25317556'
+        },
+      ]
+    },
   ]
 
   public publicaciones = [
@@ -424,40 +472,7 @@ export class Publicaciones implements OnInit{
       'subtitle': 'Informe técnico consolidado — Línea base 2026-2',
       'text': 'Informe técnico que caracteriza la experiencia de 48 estudiantes de la Universidad del Valle, sede Pacífico, y la Universidad del Pacífico en un proyecto colaborativo apoyado por inteligencia artificial. Integra evidencia cuantitativa y cualitativa y propone un plan de intervención pedagógica.',
       'doi': 'https://doi.org/10.5281/zenodo.25317573',
-      'image': 'doc103.jpg'
-    },
-    {
-      'id': 104,
-      'url': 'https://doi.org/10.5281/zenodo.25317524',
-      'target': true,
-      'date': 'Septiembre, 2025',
-      'title': 'Boletín - Infraestructura TIC Buenaventura',
-      'subtitle': 'Insights. Tecnología, Sociedad y Educación — Edición 3',
-      'text': 'Caracterización de la infraestructura TIC de instituciones educativas de básica secundaria del distrito de Buenaventura, con información levantada en 2024. El análisis compara hardware, software, conectividad, soporte, capacitación y uso pedagógico para identificar brechas y prioridades de mejoramiento.',
-      'doi': 'https://doi.org/10.5281/zenodo.25317524',
-      'image': 'doc104.jpg'
-    },
-    {
-      'id': 105,
-      'url': 'https://doi.org/10.5281/zenodo.25317547',
-      'target': true,
-      'date': 'Diciembre, 2026',
-      'title': 'Boletín - Unipacífico',
-      'subtitle': 'Insights. Tecnología, Sociedad y Educación — Edición 4, Volumen 1',
-      'text': 'Caracterización del trabajo colaborativo en Ingeniería de Sistemas de la Universidad del Pacífico, con énfasis en comunicación, coordinación, liderazgo, organización y habilidades blandas durante un proyecto apoyado por inteligencia artificial.',
-      'doi': 'https://doi.org/10.5281/zenodo.25317547',
-      'image': 'doc105.jpg'
-    },
-    {
-      'id': 106,
-      'url': 'https://doi.org/10.5281/zenodo.25317556',
-      'target': true,
-      'date': 'Diciembre, 2026',
-      'title': 'Boletín - Univalle',
-      'subtitle': 'Insights. Tecnología, Sociedad y Educación — Edición 4, Volumen 1',
-      'text': 'Caracterización del trabajo colaborativo en Proyecto Integrador de Tecnología en Desarrollo de Software de la Universidad del Valle, sede Pacífico, con análisis de participación, comunicación, visión común, liderazgo y organización.',
-      'doi': 'https://doi.org/10.5281/zenodo.25317556',
-      'image': 'doc106.jpg'
+      'image': 'doc103.webp'
     },
     {
       'id': 100,
@@ -508,20 +523,38 @@ export class Publicaciones implements OnInit{
       'licencia': 'Uso académico – GI2T / Universidad del Pacífico',
     },
     {
+      'id': 4,
+      'nombre': 'SANKOFA',
+      'imagen': 'sof_01.webp',
+      'url': 'https://sankofa.gi2t.org/',
+      'descripcion': 'Revista académica digital del programa de Ingeniería de Sistemas de la Universidad del Pacífico, creada para visibilizar los procesos de investigación. Fomenta la publicación de artículos y resultados de proyectos por parte de los estudiantes, así como notas reflexivas de los docentes, dando visibilidad a la producción investigativa del programa.',
+      'anio': 'Agosto 2026',
+      'tipo': 'Revista Académica Digital',
+      'estado': 'Activo',
+      'tecnologias': ['Angular', 'Laravel', 'PostgreSQL'],
+      'registro': 'Registro DNDA: en trámite',
+      'licencia': 'Uso académico – GI2T / Universidad del Pacífico',
+    },
+    {
       'id': 2,
       'nombre': 'EMOCIOAPP',
-      'descripcion': 'Producto de software registrado ante la Dirección Nacional de Derecho de Autor de Colombia.',
+      'imagen': 'sof_03.webp',
+      'descripcion': 'Aplicación móvil híbrida (Android/iOS) para la gestión de emociones en estudiantes de Ingeniería de Sistemas, orientada a acompañar su bienestar emocional y su desempeño académico mediante el registro y seguimiento de estados emocionales. Software registrado ante la Dirección Nacional de Derecho de Autor de Colombia.',
       'anio': 2023,
-      'tipo': 'Software',
+      'tipo': 'Aplicación Móvil',
+      'tecnologias': ['Ionic', 'Angular', 'Capacitor'],
       'registro': 'Registro DNDA: 13-95-449',
       'licencia': 'Registro de software',
     },
     {
       'id': 3,
       'nombre': 'MANDANGA',
-      'descripcion': 'Producto de software publicado y registrado ante la Dirección Nacional de Derecho de Autor de Colombia.',
+      'imagen': 'sof_02.webp',
+      'url': 'https://www.incodelpa.com/',
+      'descripcion': 'Plataforma web para la gestión académica e institucional de centros educativos, con roles diferenciados para rectoría, secretaría, docentes, estudiantes y acudientes, junto con un entorno de comunidad en línea. Opera bajo la marca «Octágono – Social Network». Software registrado ante la Dirección Nacional de Derecho de Autor de Colombia.',
       'anio': 2007,
-      'tipo': 'Software',
+      'tipo': 'Plataforma Web — Gestión Académica',
+      'tecnologias': ['Angular', 'Laravel', 'MySQL'],
       'registro': 'Registro DNDA: 13-22-462',
       'licencia': 'Registro de software',
     },
